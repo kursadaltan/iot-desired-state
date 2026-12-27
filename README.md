@@ -20,3 +20,11 @@ The firmware in `device/` builds for ESP32-C3 with ESP-IDF v6.0 and IOTMER SDK 0
 Run the tests: `bash test/run.sh`
 
 Limits: for settings, not one-time actions. Messages from one device must be processed in order. The test broker allows anonymous clients on localhost; a real one needs TLS and per-device access rules.
+
+## Use it with IOTMER
+
+This example is the settings part of an IoT backend. [IOTMER](https://www.iotmer.com/en/) provides the rest: a managed MQTT broker, per-device credentials, telemetry storage, and firmware updates with staged rollout. The firmware in `device/` already uses the [IOTMER SDK](https://github.com/iotmertech/iotmer-sdk-esp-idf), which adds TLS, broker failover and random reconnect delays.
+
+Free for up to 100 devices, then pay as you go or dedicated infrastructure: [plans](https://www.iotmer.com/en/pricing/).
+
+![Overview of an IoT backend: what to add from the first device, around 100,000 and around 1 million devices, and the IOTMER plans](docs/architecture-overview.png)
