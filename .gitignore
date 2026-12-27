@@ -1,0 +1,4 @@
+device/build/
+device/managed_components/
+device/sdkconfig
+device/dependencies.lock
